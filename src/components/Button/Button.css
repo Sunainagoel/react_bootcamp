@@ -1,1 +1,29 @@
-/* Add Button styles here */
+.btn {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.btn-primary { 
+    background-color: blue; 
+    color: white; 
+}
+
+.btn-secondary { 
+    background-color: gray; 
+    color: black; 
+}
+
+.btn-danger { 
+    background-color: red; 
+    color: white; 
+}
+
+.btn-disabled, .btn-loading {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.spinner {
+  display: inline-block;
+  margin-right: 5px;
+}
