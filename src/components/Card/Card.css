@@ -1,1 +1,25 @@
-/* Add Card styles here */
+.card {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  font-family: sans-serif;
+}
+
+.card-header {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+  font-weight: bold;
+}
+
+.card-body {
+  padding: 1rem;
+  flex-grow: 1;
+}
+
+.card-footer {
+  padding: 1rem;
+  border-top: 1px solid #eee;
+  background-color: #fafafa;
+}
