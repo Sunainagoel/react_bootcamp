@@ -1,1 +1,33 @@
-/* Add Badge styles here */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 4px;
+  background-color: lightgray;
+  color: black;
+  font-family: sans-serif;
+}
+
+.badge-success {
+  background-color: green;
+  color: white;
+}
+
+.badge-warning {
+  background-color: orange;
+  color: black;
+}
+
+.badge-danger {
+  background-color: red;
+  color: white;
+}
+
+.badge-pill {
+  border-radius: 9999px;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
